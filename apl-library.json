@@ -3,7 +3,7 @@
  "package": "rospkg",
  "version": "1.0.0",
  "title": "مكتبة rospkg للغة APL",
- "description": "مكتبة rospkg للغة APL. كلمات عربية للغة APL تلف حزمة rospkg.",
+ "description": "إدارة حزم ROS وبيئتها بأسماء عربية: التوزيعات والمانيفست.",
  "entry": "rospkg_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
